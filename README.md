@@ -1,7 +1,5 @@
 # Retail & Ecommerce Marketing Skills for AI Agents
 
-NOTE: If you're not technical or don't use Claude Code, OpenAI Codex and other coding agents, use RMOS (Retail Marketing OS) instead: add https://retail-marketing-os.vercel.app/api/mcp as a custom connector in Claude and sign in when asked. It runs these skills with your brand's strategy, approvals and claims checks.
-
 A collection of AI agent skills for retail and ecommerce marketing. Built for marketing leaders and managers who want AI coding agents to help with conversion optimization, copywriting, SEO, paid ads, retail/dealer marketing, growth engineering, and orchestrate all of marketing in an organised way. Works with Claude Code, OpenAI Codex, Cursor, Windsurf, and any agent that supports the [Agent Skills spec](https://agentskills.io).
 
 Maintained by Sush Padhye ([GitHub](https://github.com/sushpadhye6789) · [LinkedIn](https://www.linkedin.com/in/sushpadhye)) — 87 retail and ecommerce marketing skills (POS marketing, retail media, local marketing, trade marketing, visual merchandising, experiential marketing, distribution-model and brand-tier classification, and more), an outcome-based front door (`start-here`), and the governance layer that keeps them consistent with each other. Originally forked from [Corey Haines' marketingskills](https://github.com/coreyhaines31/marketingskills); retail/ecommerce is the primary focus now, not an extension of the original SaaS-leaning skill set.

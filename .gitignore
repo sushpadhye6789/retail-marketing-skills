@@ -6,7 +6,8 @@ mcp-server/dist/
 
 # Skill install artifacts (npx skills add)
 .agents/
-.claude/
+.claude/*
+!.claude/settings.json
 skills-lock.json
 
 # Environment variables / secrets
